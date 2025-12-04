@@ -1,0 +1,9 @@
+pandas
+numpy
+matplotlib
+mysql-connector-python
+python-dotenv
+streamlit
+fastapi
+uvicorn
+pytest
